@@ -9,8 +9,6 @@ Enthusiastic Mathematician
 
 Hi, I am a mathematician with strong foundations in advanced areas such as algebra, analysis, probability, and graph theory.
 
-My current focus lies in applying my mathematical expertise to the dynamic fields of data science and cybersecurity.
-
 #### Connect with me:
 
 <a href="https://www.linkedin.com/in/carlos-espinosa-valdez">
